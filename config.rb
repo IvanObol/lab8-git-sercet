@@ -1,0 +1,1 @@
+AUTH_TOKEN = ENV.fetch("AUTH_TOKEN")
